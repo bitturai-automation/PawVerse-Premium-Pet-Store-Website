@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PawVerse — Everything Your Pet Loves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="announce">Free shipping over <b>$49</b> &nbsp;·&nbsp; Same-day vet booking in select cities &nbsp;·&nbsp; New pet parents get <b>15% off</b> first order</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</a>
+    <nav class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="dogs.html">Dogs</a>
+      <a href="cats.html">Cats</a>
+      <a href="deals.html">Deals</a>
+      <a href="care.html">Pet Care</a>
+      <a href="adopt.html">Adoption</a>
+      <a href="vet.html">Vet Booking</a>
+    </nav>
+    <form class="nav-search nav-search-form">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" name="q" placeholder="Search food, toys, breeds…">
+    </form>
+    <div class="nav-icons">
+      <a class="icon-btn" href="#" aria-label="Wishlist" title="Wishlist">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+        <span class="badge-count js-wish-count" style="display:none;">0</span>
+      </a>
+      <a class="icon-btn" href="account.html" aria-label="Account" title="Account">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="icon-btn" href="#" aria-label="Cart" title="Cart" data-cart-open>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="19" cy="21" r="1.3"/><path d="M2.5 3h2.4l2.6 12.2a2 2 0 0 0 2 1.6h8a2 2 0 0 0 2-1.5L21.5 7H6"/></svg>
+        <span class="badge-count js-cart-count" style="display:none;">0</span>
+      </a>
+      <button class="icon-btn menu-toggle" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="reveal in">
+      <span class="eyebrow">Premium Pet Store · Est. for happier tails</span>
+      <h1 style="margin-top:18px;">Everything <span>Your Pet</span> Loves.</h1>
+      <p class="lede">Vet-approved food, plush toys, and cozy gear for dogs, cats, birds, fish and every small companion in between — curated by people who actually have pet hair on their couch.</p>
+      <div class="hero-ctas">
+        <a href="shop.html" class="btn btn-primary">
+          Shop the Collection
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="vet.html" class="btn btn-outline">Book a Vet Visit</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>240k+</strong><span>Happy pet parents</span></div>
+        <div><strong>4.9/5</strong><span>Avg. product rating</span></div>
+        <div><strong>1,800+</strong><span>Vet-approved products</span></div>
+      </div>
+    </div>
+    <div class="hero-art reveal in">
+      <div class="blob-wrap">
+        <img src="https://images.unsplash.com/photo-1611250282006-4484dd3fba6b?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Golden retriever puppy with blue collar">
+      </div>
+      <div class="float-card rating">
+        <span class="stars">★★★★★</span>
+        <div><strong>4.9 rating</strong><span>from 38,200 reviews</span></div>
+      </div>
+      <div class="float-card delivery">
+        <div class="float-icn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="11" rx="2"/><path d="M16 10h3l3 3v5h-6"/><circle cx="6" cy="20" r="1.6"/><circle cx="17.5" cy="20" r="1.6"/></svg>
+        </div>
+        <div><strong style="display:block;font-family:'Space Grotesk',sans-serif;font-size:14px;">Delivered in 24h</strong><span style="font-size:11px;color:var(--muted);">On orders before 2pm</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORY STRIP ============ -->
+<section style="padding:20px 0 56px;">
+  <div class="wrap">
+    <div class="cat-strip reveal">
+      <a class="cat-item" href="dogs.html"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1602241628512-459cdd3234fe?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Dogs"></div><span>Dogs</span></a>
+      <a class="cat-item" href="cats.html"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Cats"></div><span>Cats</span></a>
+      <a class="cat-item" href="shop.html"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Small pets"></div><span>Small Pets</span></a>
+      <a class="cat-item" href="shop.html?q=food"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Food"></div><span>Food</span></a>
+      <a class="cat-item" href="shop.html?q=toys"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Toys"></div><span>Toys</span></a>
+      <a class="cat-item" href="shop.html?q=grooming"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1549297161-14f79605a74c?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Grooming"></div><span>Grooming</span></a>
+      <a class="cat-item" href="shop.html?q=health"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1637098063179-d73d8034621c?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Healthcare"></div><span>Healthcare</span></a>
+      <a class="cat-item" href="shop.html?q=apparel"><div class="cat-circle"><img src="https://images.unsplash.com/photo-1598628461950-268968751a2e?fm=jpg&q=75&w=400&auto=format&fit=crop" alt="Apparel"></div><span>Apparel</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<section style="padding:0 0 68px;">
+  <div class="wrap">
+    <div class="trust-bar reveal">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="11" rx="2"/><path d="M16 10h3l3 3v5h-6"/><circle cx="6" cy="20" r="1.6"/><circle cx="17.5" cy="20" r="1.6"/></svg></div>
+          <div><strong>Free next-day delivery</strong><span>On every order over $49</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/></svg></div>
+          <div><strong>Vet-formulated products</strong><span>Reviewed by licensed vets</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2"/><path d="M21 4v6h-6"/></svg></div>
+          <div><strong>60-day easy returns</strong><span>No questions, full refund</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>
+          <div><strong>Live pet-care chat</strong><span>Real humans, 24/7</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TODAY'S DEALS ============ -->
+<section id="deals">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Limited time</span><h2>Today's Deals</h2></div>
+      <a class="sec-link" href="deals.html">View all deals <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="deal-banner reveal">
+      <div>
+        <span class="eyebrow" style="color:#C7C2FF;">Weekend Flash Sale</span>
+        <h3 style="font-size:clamp(24px,3vw,34px);margin:14px 0 12px;">Up to 30% off cozy beds &amp; winter coats</h3>
+        <p style="font-size:14.5px;opacity:.9;max-width:420px;line-height:1.6;">Stock up before the cold snap — orthopedic beds, fleece coats, and heated mats for dogs and cats.</p>
+        <div class="deal-timer">
+          <div><strong>18</strong><span>hrs</span></div>
+          <div><strong>42</strong><span>min</span></div>
+          <div><strong>09</strong><span>sec</span></div>
+        </div>
+        <a href="deals.html" class="btn btn-accent">Shop the sale</a>
+      </div>
+      <div class="blob-wrap">
+        <img src="https://images.unsplash.com/photo-1618397360709-9dd900837411?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Dog resting on a plush bear toy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOP BY PET BENTO ============ -->
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Featured collections</span><h2>Shop by Pet</h2></div>
+      <a class="sec-link" href="shop.html">Browse all categories <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="bento reveal">
+      <a href="dogs.html" class="bento-card bento-1">
+        <img src="https://images.unsplash.com/photo-1611250282006-4484dd3fba6b?fm=jpg&q=80&w=1000&auto=format&fit=crop" alt="Dog essentials">
+        <div class="bento-content"><span class="count">420+ products</span><h3>Dog Essentials</h3></div>
+      </a>
+      <a href="cats.html" class="bento-card bento-2">
+        <img src="https://images.unsplash.com/photo-1647806422508-0322f33e270b?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Cat comforts">
+        <div class="bento-content"><span class="count">310+ products</span><h3>Cat Comforts</h3></div>
+      </a>
+      <a href="dogs.html" class="bento-card bento-3">
+        <img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=80&w=700&auto=format&fit=crop" alt="New puppy starter kits">
+        <div class="bento-content"><span class="count">Starter kits</span><h3>New Puppies</h3></div>
+      </a>
+      <a href="dogs.html" class="bento-card bento-4">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?fm=jpg&q=80&w=700&auto=format&fit=crop" alt="Senior pet care">
+        <div class="bento-content"><span class="count">Comfort care</span><h3>Senior Pets</h3></div>
+      </a>
+      <a href="cats.html" class="bento-card bento-3">
+        <img src="https://images.unsplash.com/photo-1597838816882-4435b1977fbe?fm=jpg&q=80&w=700&auto=format&fit=crop" alt="Kitten essentials">
+        <div class="bento-content"><span class="count">New arrivals</span><h3>Kitten Corner</h3></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEST SELLERS ============ -->
+<section id="dogs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Loved by the pack</span><h2>Best Sellers</h2></div>
+      <a class="sec-link" href="dogs.html">View all bestsellers <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tab-row reveal" id="bestSellerTabs">
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="dog">Dog</button>
+      <button class="tab-btn" data-filter="cat">Cat</button>
+      <button class="tab-btn" data-filter="toys">Toys</button>
+      <button class="tab-btn" data-filter="food">Food</button>
+    </div>
+    <div class="prod-grid reveal" id="bestSellerGrid">
+
+      <div class="prod-card" data-cat="dog" data-type="toys">
+        <div class="prod-img">
+          <span class="prod-tag tag-best">Bestseller</span>
+          <button class="prod-wish" onclick="toggleWishlist(1, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Red rubber chew bone toy">
+        </div>
+        <span class="prod-cat">Toys</span>
+        <h4>TailWag Rubber Chew Bone</h4>
+        <div class="prod-stars">★★★★★ <span>(2,140)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$14.99</span>
+          <button class="prod-add" onclick="addToCart(1)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card" data-cat="dog" data-type="food">
+        <div class="prod-img">
+          <span class="prod-tag tag-sale">-20%</span>
+          <button class="prod-wish" onclick="toggleWishlist(2, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Golden retriever puppy, kibble muse">
+        </div>
+        <span class="prod-cat">Food</span>
+        <h4>Golden Hour Puppy Kibble, 5lb</h4>
+        <div class="prod-stars">★★★★★ <span>(3,802)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$28.40<del>$35.50</del></span>
+          <button class="prod-add" onclick="addToCart(2)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card" data-cat="dog" data-type="toys">
+        <div class="prod-img">
+          <span class="prod-tag tag-new">New</span>
+          <button class="prod-wish" onclick="toggleWishlist(3, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Multicolored squeaky bone toy set">
+        </div>
+        <span class="prod-cat">Toys</span>
+        <h4>Confetti Squeak Trio Set</h4>
+        <div class="prod-stars">★★★★☆ <span>(981)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$19.99</span>
+          <button class="prod-add" onclick="addToCart(3)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card" data-cat="dog" data-type="apparel">
+        <div class="prod-img">
+          <button class="prod-wish" onclick="toggleWishlist(4, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1598628461950-268968751a2e?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Pug wearing a sunny bandana">
+        </div>
+        <span class="prod-cat">Apparel</span>
+        <h4>Sunbeam Woven Bandana</h4>
+        <div class="prod-stars">★★★★★ <span>(1,304)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$11.50</span>
+          <button class="prod-add" onclick="addToCart(4)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section style="background:#fff;">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">The PawVerse difference</span><h2>Why Pet Parents Choose Us</h2></div>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <div class="why-icn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/></svg></div>
+        <h4>Vet-reviewed sourcing</h4>
+        <p>Every formula and toy on our shelves is checked against current veterinary safety guidance before it's listed.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="11" rx="2"/><path d="M16 10h3l3 3v5h-6"/><circle cx="6" cy="20" r="1.6"/><circle cx="17.5" cy="20" r="1.6"/></svg></div>
+        <h4>Delivered fast, packed right</h4>
+        <p>Cold-chain packaging for fresh food, chew-proof boxes for the destroyers, and next-day shipping nationwide.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h4>Subscribe &amp; never run out</h4>
+        <p>Set food and litter deliveries on autopilot, pause or shift dates anytime, and save 10% on every refill.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h4>Real advice, not scripts</h4>
+        <p>Our care team includes vet techs and trainers who answer breed-specific questions, not a canned FAQ bot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRENDING (CATS) ============ -->
+<section id="cats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Rising fast</span><h2>Trending for Cats</h2></div>
+      <a class="sec-link" href="cats.html">Shop all cat products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="prod-grid reveal">
+
+      <div class="prod-card">
+        <div class="prod-img">
+          <span class="prod-tag tag-new">New</span>
+          <button class="prod-wish" onclick="toggleWishlist(9, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Tabby cat with wand toy">
+        </div>
+        <span class="prod-cat">Toys</span>
+        <h4>Tuxedo Tumble Wand Toy</h4>
+        <div class="prod-stars">★★★★★ <span>(1,662)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$9.99</span>
+          <button class="prod-add" onclick="addToCart(9)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <div class="prod-img">
+          <span class="prod-tag tag-best">Bestseller</span>
+          <button class="prod-wish" onclick="toggleWishlist(10, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1582725461742-8ecd962c260d?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Calico cat resting on soft mat">
+        </div>
+        <span class="prod-cat">Comfort</span>
+        <h4>Nimbus Self-Warming Mat</h4>
+        <div class="prod-stars">★★★★★ <span>(2,238)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$34.00</span>
+          <button class="prod-add" onclick="addToCart(10)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <div class="prod-img">
+          <span class="prod-tag tag-sale">-15%</span>
+          <button class="prod-wish" onclick="toggleWishlist(11, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1596854372745-0906a0593bca?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Orange tabby cat, broth topper muse">
+        </div>
+        <span class="prod-cat">Food</span>
+        <h4>Whisker Broth Toppers, 6pk</h4>
+        <div class="prod-stars">★★★★☆ <span>(864)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$16.15<del>$19.00</del></span>
+          <button class="prod-add" onclick="addToCart(11)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <div class="prod-img">
+          <button class="prod-wish" onclick="toggleWishlist(12, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1559436257-2660d12a8e3a?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Russian blue cat, grooming muse">
+        </div>
+        <span class="prod-cat">Grooming</span>
+        <h4>Velvet Paw Grooming Brush</h4>
+        <div class="prod-stars">★★★★★ <span>(1,510)</span></div>
+        <div class="prod-bottom">
+          <span class="prod-price">$21.99</span>
+          <button class="prod-add" onclick="addToCart(12)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ VET / ADOPTION SPLIT ============ -->
+<section id="vet">
+  <div class="wrap">
+    <div class="split-cta reveal">
+      <div class="split-card teal">
+        <span class="eyebrow" style="color:#D7F5EE;">Healthcare</span>
+        <h3 style="margin-top:12px;">Book a Vet Visit in Minutes</h3>
+        <p>Same-day video consults or in-clinic appointments with vets near you — no waiting room required.</p>
+        <div><a href="vet.html" class="btn btn-ghost-white">Book appointment</a></div>
+        <img src="https://images.unsplash.com/photo-1637098063179-d73d8034621c?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Golden retriever, healthcare visual">
+      </div>
+      <div class="split-card dark">
+        <span class="eyebrow" style="color:#FFD9AE;">Adoption</span>
+        <h3 style="margin-top:12px;">Meet Pets Waiting for a Home</h3>
+        <p>We partner with local shelters to help rescues find their people. Every adoption ships with a starter kit, on us.</p>
+        <div><a href="adopt.html" class="btn btn-accent">See adoptable pets</a></div>
+        <img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Litter of puppies available for adoption">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section style="background:#fff;">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Verified pet parents</span><h2>What the Pack Is Saying</h2></div>
+    </div>
+    <div class="test-grid reveal">
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p>"Switched our senior lab to the joint-support kibble and within three weeks she was taking the stairs again. Customer support even followed up to check in."</p>
+        <div class="test-person">
+          <div class="avatar" style="background:var(--primary);">R</div>
+          <div><strong>Renee M.</strong><span>Owner of Biscuit, 11yo Labrador</span></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p>"The subscription saved my sanity — litter shows up two days before we run out, every time. Wish every brand made auto-refill this painless."</p>
+        <div class="test-person">
+          <div class="avatar" style="background:var(--secondary);">D</div>
+          <div><strong>Daniel K.</strong><span>Owner of Miso &amp; Nori, cats</span></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★☆</div>
+        <p>"Booked a video vet call at 9pm when our puppy wouldn't stop scratching — had an answer and a treatment plan before bed. Genuinely reassuring."</p>
+        <div class="test-person">
+          <div class="avatar" style="background:var(--accent-dark);">S</div>
+          <div><strong>Sasha P.</strong><span>Owner of Wafflez, Cavapoo</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PET CARE TIPS ============ -->
+<section id="care">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">From the PawVerse journal</span><h2>Pet Care Tips</h2></div>
+      <a class="sec-link" href="care.html">Read the blog <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tip-grid reveal">
+      <a class="tip-card" href="care.html">
+        <div class="tip-img"><img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=80&w=600&auto=format&fit=crop" alt="Litter of puppies"></div>
+        <div class="tip-body">
+          <span class="tip-cat">New Owners</span>
+          <h4>The First 30 Days With a New Puppy</h4>
+          <p>A week-by-week checklist for vaccines, crate training, and surviving the 3am zoomies.</p>
+          <span class="tip-read">Read more →</span>
+        </div>
+      </a>
+      <a class="tip-card" href="care.html">
+        <div class="tip-img"><img src="https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fm=jpg&q=80&w=600&auto=format&fit=crop" alt="Tabby cat indoors"></div>
+        <div class="tip-body">
+          <span class="tip-cat">Cat Health</span>
+          <h4>Reading Your Cat's Body Language</h4>
+          <p>What tail flicks, slow blinks, and ear position actually tell you about how your cat feels.</p>
+          <span class="tip-read">Read more →</span>
+        </div>
+      </a>
+      <a class="tip-card" href="care.html">
+        <div class="tip-img"><img src="https://images.unsplash.com/photo-1637098063179-d73d8034621c?fm=jpg&q=80&w=600&auto=format&fit=crop" alt="Golden retriever outdoors"></div>
+        <div class="tip-body">
+          <span class="tip-cat">Senior Care</span>
+          <h4>Keeping Senior Dogs Active &amp; Comfortable</h4>
+          <p>Low-impact exercise, joint supplements, and bed setups that ease pressure on aging hips.</p>
+          <span class="tip-read">Read more →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section>
+  <div class="wrap">
+    <div class="newsletter reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--accent);">Join 90,000+ pet parents</span>
+        <h2>Get Care Tips &amp; First Dibs on Deals</h2>
+        <p>One email a week: seasonal care reminders, new arrivals, and subscriber-only discount codes. No spam, just tail wags.</p>
+        <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit" class="btn btn-accent">Subscribe</button>
+        </form>
+      </div>
+      <div class="news-art">
+        <div class="blob-wrap">
+          <img src="https://images.unsplash.com/photo-1513549054-cb3611a004fe?fm=jpg&q=80&w=700&auto=format&fit=crop" alt="Golden retriever sitting on green grass">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM FEED ============ -->
+<section style="padding-top:20px;">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">@pawverse</span><h2>Tag Us in Your Pet's Best Angle</h2></div>
+    </div>
+    <div class="insta-grid reveal">
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Dog in the grass" data-full="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1558201496-a35f22e7fb5c?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Tabby kitten close up" data-full="https://images.unsplash.com/photo-1558201496-a35f22e7fb5c?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1549297161-14f79605a74c?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Poodle puppy on sofa" data-full="https://images.unsplash.com/photo-1549297161-14f79605a74c?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Dog biting a ball" data-full="https://images.unsplash.com/photo-1591946614720-90a587da4a36?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1602241628512-459cdd3234fe?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Golden retriever with collar" data-full="https://images.unsplash.com/photo-1602241628512-459cdd3234fe?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+      <button class="insta-item" type="button" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1596854372745-0906a0593bca?fm=jpg&q=75&w=300&auto=format&fit=crop" alt="Orange tabby cat" data-full="https://images.unsplash.com/photo-1596854372745-0906a0593bca?fm=jpg&q=90&w=1200&auto=format&fit=crop"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</div>
+        <p class="desc">Premium, vet-reviewed food, gear and care for every kind of pet — delivered fast, backed by real people.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="dogs.html">Dogs</a></li>
+          <li><a href="cats.html">Cats</a></li>
+          <li><a href="shop.html?q=food">Food</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="vet.html">Vet Booking</a></li>
+          <li><a href="adopt.html">Pet Adoption</a></li>
+          <li><a href="shop.html?q=grooming">Grooming</a></li>
+          <li><a href="#">Pet Insurance</a></li>
+          <li><a href="#">Training</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PawVerse, Inc. All rights reserved.</span>
+      <div class="pay-icons">
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  // Tab row filter (Best sellers) — homepage only
+  document.querySelectorAll('#bestSellerTabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#bestSellerTabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      const cards = document.querySelectorAll('#bestSellerGrid .prod-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const match = filter === 'all'
+          || card.dataset.cat === filter
+          || card.dataset.type === filter;
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      let empty = document.getElementById('bestSellerEmpty');
+      if (visible === 0) {
+        if (!empty) {
+          empty = document.createElement('div');
+          empty.id = 'bestSellerEmpty';
+          empty.className = 'empty-state';
+          empty.style.gridColumn = '1/-1';
+          empty.innerHTML = `<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><p>No bestsellers in this filter yet — check the full <a href="shop.html" style="color:var(--primary);font-weight:600;">Shop page</a>.</p>`;
+          document.getElementById('bestSellerGrid').appendChild(empty);
+        }
+        empty.style.display = 'block';
+      } else if (empty) {
+        empty.style.display = 'none';
+      }
+    });
+  });
+
+  // Countdown timer for deal banner — homepage only
+  (function(){
+    let h=18,m=42,s=9;
+    const els = document.querySelectorAll('.deal-timer strong');
+    if(!els.length) return;
+    setInterval(()=>{
+      s--; if(s<0){s=59;m--;} if(m<0){m=59;h--;} if(h<0){h=0;m=0;s=0;}
+      els[0].textContent=String(h).padStart(2,'0');
+      els[1].textContent=String(m).padStart(2,'0');
+      els[2].textContent=String(s).padStart(2,'0');
+    },1000);
+  })();
+</script>
+
+</body>
+</html>

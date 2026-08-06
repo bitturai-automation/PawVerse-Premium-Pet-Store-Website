@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Adoption — PawVerse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="announce">Free shipping over <b>$49</b> &nbsp;·&nbsp; Same-day vet booking in select cities &nbsp;·&nbsp; New pet parents get <b>15% off</b> first order</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</a>
+    <nav class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="dogs.html">Dogs</a>
+      <a href="cats.html">Cats</a>
+      <a href="deals.html">Deals</a>
+      <a href="care.html">Pet Care</a>
+      <a href="adopt.html" style="color:var(--primary);font-weight:700;">Adoption</a>
+      <a href="vet.html">Vet Booking</a>
+    </nav>
+    <form class="nav-search nav-search-form">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" name="q" placeholder="Search food, toys, breeds…" value="">
+    </form>
+    <div class="nav-icons">
+      <a class="icon-btn" href="#" aria-label="Wishlist" title="Wishlist">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+        <span class="badge-count js-wish-count" style="display:none;">0</span>
+      </a>
+      <a class="icon-btn" href="account.html" aria-label="Account" title="Account">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="icon-btn" href="#" aria-label="Cart" title="Cart" data-cart-open>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="19" cy="21" r="1.3"/><path d="M2.5 3h2.4l2.6 12.2a2 2 0 0 0 2 1.6h8a2 2 0 0 0 2-1.5L21.5 7H6"/></svg>
+        <span class="badge-count js-cart-count" style="display:none;">0</span>
+      </a>
+      <button class="icon-btn menu-toggle" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="wrap" style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:30px;align-items:center;">
+    <div>
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Adoption</span></div>
+      <h1>Meet Pets Waiting for a Home</h1>
+      <p>We partner with local shelters across the country to help rescues find their people. Every adoption ships home with a free starter kit, on us.</p>
+    </div>
+    <div style="height:170px;border-radius:28px;overflow:hidden;">
+      <img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=80&w=700&auto=format&fit=crop" alt="Litter of puppies" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="trust-bar reveal" style="margin-bottom:44px;">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/></svg></div>
+          <div><strong>Vet health-checked</strong><span>Every pet is examined pre-adoption</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="11" rx="2"/><path d="M16 10h3l3 3v5h-6"/><circle cx="6" cy="20" r="1.6"/><circle cx="17.5" cy="20" r="1.6"/></svg></div>
+          <div><strong>Free starter kit</strong><span>Food, leash &amp; bed included</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><strong>30-day support line</strong><span>Trainers on call after adoption</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <div><strong>Meet-and-greet first</strong><span>No pressure, no rush decisions</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-row reveal" id="adoptTabs">
+      <button class="tab-btn active" data-sp="All">All</button>
+      <button class="tab-btn" data-sp="Dogs">Dogs</button>
+      <button class="tab-btn" data-sp="Cats">Cats</button>
+    </div>
+    <div class="adopt-grid reveal" id="adoptGrid">
+      <div class="adopt-card" data-sp="dog">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1611250282006-4484dd3fba6b?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Biscuit, Labrador Mix">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Biscuit</h4><span class="age">2 yrs</span></div>
+          <span class="prod-cat">Labrador Mix</span>
+          <div class="adopt-tags"><span>Good with kids</span><span>House-trained</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Biscuit')">Meet Biscuit</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="cat">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1647806422508-0322f33e270b?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Nori, Domestic Shorthair">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Nori</h4><span class="age">1 yr</span></div>
+          <span class="prod-cat">Domestic Shorthair</span>
+          <div class="adopt-tags"><span>Litter-trained</span><span>Shy at first</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Nori')">Meet Nori</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="dog">
+        <div class="adopt-img">
+          <span class="adopt-status">Foster to Adopt</span>
+          <img src="https://images.unsplash.com/photo-1549297161-14f79605a74c?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Wafflez, Cavapoo Puppy">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Wafflez</h4><span class="age">4 mo</span></div>
+          <span class="prod-cat">Cavapoo Puppy</span>
+          <div class="adopt-tags"><span>Needs training</span><span>Great with dogs</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Wafflez')">Meet Wafflez</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="cat">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Miso, Tabby">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Miso</h4><span class="age">3 yrs</span></div>
+          <span class="prod-cat">Tabby</span>
+          <div class="adopt-tags"><span>Calm</span><span>Good with cats</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Miso')">Meet Miso</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="dog">
+        <div class="adopt-img">
+          <span class="adopt-status">Foster to Adopt</span>
+          <img src="https://images.unsplash.com/photo-1546238232-20216dec9f72?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Scout & Daisy, Lab Puppies">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Scout & Daisy</h4><span class="age">8 wks</span></div>
+          <span class="prod-cat">Lab Puppies</span>
+          <div class="adopt-tags"><span>Litter of 2</span><span>Bonded pair</span><span>Dewormed</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Scout & Daisy')">Meet Scout</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="cat">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1582725461742-8ecd962c260d?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Peanut, Calico">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Peanut</h4><span class="age">6 yrs</span></div>
+          <span class="prod-cat">Calico</span>
+          <div class="adopt-tags"><span>Senior-friendly</span><span>Independent</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Peanut')">Meet Peanut</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="dog">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1513549054-cb3611a004fe?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Rusty, Golden Retriever">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Rusty</h4><span class="age">5 yrs</span></div>
+          <span class="prod-cat">Golden Retriever</span>
+          <div class="adopt-tags"><span>Great with kids</span><span>Trained</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Rusty')">Meet Rusty</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="cat">
+        <div class="adopt-img">
+          <span class="adopt-status">Ready Now</span>
+          <img src="https://images.unsplash.com/photo-1559436257-2660d12a8e3a?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Juniper, Russian Blue Mix">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Juniper</h4><span class="age">10 mo</span></div>
+          <span class="prod-cat">Russian Blue Mix</span>
+          <div class="adopt-tags"><span>Playful</span><span>Good with cats</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Juniper')">Meet Juniper</button>
+        </div>
+      </div>
+      <div class="adopt-card" data-sp="cat">
+        <div class="adopt-img">
+          <span class="adopt-status">Foster to Adopt</span>
+          <img src="https://images.unsplash.com/photo-1596854372745-0906a0593bca?fm=jpg&q=80&w=500&auto=format&fit=crop" alt="Clementine, Orange Tabby">
+        </div>
+        <div class="adopt-body">
+          <div class="name-row"><h4>Clementine</h4><span class="age">2 yrs</span></div>
+          <span class="prod-cat">Orange Tabby</span>
+          <div class="adopt-tags"><span>Loves laps</span><span>Good with kids</span><span>Vaccinated</span></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="adoptClick('Clementine')">Meet Clementine</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</div>
+        <p class="desc">Premium, vet-reviewed food, gear and care for every kind of pet — delivered fast, backed by real people.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="dogs.html">Dogs</a></li>
+          <li><a href="cats.html">Cats</a></li>
+          <li><a href="shop.html?q=food">Food</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="deals.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="vet.html">Vet Booking</a></li>
+          <li><a href="adopt.html">Pet Adoption</a></li>
+          <li><a href="shop.html?q=grooming">Grooming</a></li>
+          <li><a href="#">Pet Insurance</a></li>
+          <li><a href="#">Training</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="care.html">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PawVerse, Inc. All rights reserved.</span>
+      <div class="pay-icons">
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  document.querySelectorAll('#adoptTabs .tab-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('#adoptTabs .tab-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const sp = btn.dataset.sp;
+      const map = {All:null, Dogs:'dog', Cats:'cat'};
+      const val = map[sp];
+      document.querySelectorAll('.adopt-card').forEach(card=>{
+        card.style.display = (!val || card.dataset.sp===val) ? '' : 'none';
+      });
+    });
+  });
+  function adoptClick(name){
+    toast(name + "'s foster team will reach out within 24 hours!");
+  }
+</script>
+</body>
+</html>

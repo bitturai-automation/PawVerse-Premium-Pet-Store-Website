@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account — PawVerse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="announce">Free shipping over <b>$49</b> &nbsp;·&nbsp; Same-day vet booking in select cities &nbsp;·&nbsp; New pet parents get <b>15% off</b> first order</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</a>
+    <nav class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="dogs.html">Dogs</a>
+      <a href="cats.html">Cats</a>
+      <a href="deals.html">Deals</a>
+      <a href="care.html">Pet Care</a>
+      <a href="adopt.html">Adoption</a>
+      <a href="vet.html">Vet Booking</a>
+    </nav>
+    <form class="nav-search nav-search-form">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" name="q" placeholder="Search food, toys, breeds…" value="">
+    </form>
+    <div class="nav-icons">
+      <a class="icon-btn" href="#" aria-label="Wishlist" title="Wishlist">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+        <span class="badge-count js-wish-count" style="display:none;">0</span>
+      </a>
+      <a class="icon-btn" href="account.html" aria-label="Account" title="Account">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a class="icon-btn" href="#" aria-label="Cart" title="Cart" data-cart-open>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="19" cy="21" r="1.3"/><path d="M2.5 3h2.4l2.6 12.2a2 2 0 0 0 2 1.6h8a2 2 0 0 0 2-1.5L21.5 7H6"/></svg>
+        <span class="badge-count js-cart-count" style="display:none;">0</span>
+      </a>
+      <button class="icon-btn menu-toggle" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero" style="padding:44px 0 0;border-bottom:none;">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>My Account</span></div>
+  </div>
+</section>
+
+<section style="padding-top:20px;">
+  <div class="wrap">
+    <div class="auth-wrap" id="authWrap">
+
+      <div class="auth-toggle" id="authToggle">
+        <button class="active" data-tab="login">Log In</button>
+        <button data-tab="signup">Sign Up</button>
+      </div>
+
+      <!-- LOGIN -->
+      <div class="auth-card" id="loginCard">
+        <h2>Welcome back</h2>
+        <p class="sub">Log in to track orders, manage your pets, and reorder favorites in one click.</p>
+
+        <button type="button" class="social-btn" onclick="toast('Social login isn\'t connected in this preview yet')">
+          <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.87c2.27-2.09 3.57-5.17 3.57-8.81z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.08.72-2.45 1.15-4.06 1.15-3.13 0-5.78-2.11-6.73-4.96H1.27v3.11A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.27 14.27a7.2 7.2 0 0 1 0-4.54v-3.1H1.27a12 12 0 0 0 0 10.75z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.94 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.63l4 3.1C6.22 6.86 8.87 4.75 12 4.75z"/></svg>
+          Continue with Google
+        </button>
+
+        <form id="loginForm" novalidate>
+          <div class="auth-field" id="loginEmailField">
+            <label>Email address</label>
+            <input type="email" id="loginEmail" placeholder="you@email.com">
+            <span class="err">Enter a valid email address</span>
+          </div>
+          <div class="auth-field" id="loginPassField">
+            <label>Password</label>
+            <input type="password" id="loginPass" placeholder="••••••••">
+            <span class="err">Password must be at least 6 characters</span>
+          </div>
+          <div class="auth-row-between">
+            <label><input type="checkbox" checked style="accent-color:var(--primary);"> Remember me</label>
+            <a href="#" onclick="toast('Password reset isn\'t wired up in this preview'); return false;">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Log In</button>
+        </form>
+
+        <p class="auth-switch">New to PawVerse? <a href="#" data-switch="signup">Create an account</a></p>
+      </div>
+
+      <!-- SIGNUP -->
+      <div class="auth-card" id="signupCard" style="display:none;">
+        <h2>Create your account</h2>
+        <p class="sub">Join 90,000+ pet parents — free shipping over $49 and 15% off your first order.</p>
+
+        <button type="button" class="social-btn" onclick="toast('Social sign-up isn\'t connected in this preview yet')">
+          <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.87c2.27-2.09 3.57-5.17 3.57-8.81z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.92l-3.87-3c-1.08.72-2.45 1.15-4.06 1.15-3.13 0-5.78-2.11-6.73-4.96H1.27v3.11A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.27 14.27a7.2 7.2 0 0 1 0-4.54v-3.1H1.27a12 12 0 0 0 0 10.75z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.94 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.63l4 3.1C6.22 6.86 8.87 4.75 12 4.75z"/></svg>
+          Continue with Google
+        </button>
+
+        <form id="signupForm" novalidate>
+          <div class="auth-field" id="signupNameField">
+            <label>Full name</label>
+            <input type="text" id="signupName" placeholder="Jane Appleseed">
+            <span class="err">Enter your name</span>
+          </div>
+          <div class="auth-field" id="signupEmailField">
+            <label>Email address</label>
+            <input type="email" id="signupEmail" placeholder="you@email.com">
+            <span class="err">Enter a valid email address</span>
+          </div>
+          <div class="auth-field" id="signupPassField">
+            <label>Password</label>
+            <input type="password" id="signupPass" placeholder="At least 6 characters">
+            <span class="err">Password must be at least 6 characters</span>
+          </div>
+          <div class="auth-field" id="signupConfirmField">
+            <label>Confirm password</label>
+            <input type="password" id="signupConfirm" placeholder="Re-enter your password">
+            <span class="err">Passwords don't match</span>
+          </div>
+          <div class="auth-row-between">
+            <label><input type="checkbox" id="signupTerms" style="accent-color:var(--primary);"> I agree to the Terms &amp; Privacy Policy</label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Create Account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="#" data-switch="login">Log in</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.5" cy="10" rx="2" ry="2.6"/><ellipse cx="10.8" cy="6.3" rx="2" ry="2.6"/><ellipse cx="15.4" cy="6.3" rx="2" ry="2.6"/><ellipse cx="19" cy="10.3" rx="2" ry="2.6"/><path d="M12.2 12c-3.5 0-6.5 2.6-6.5 5.7 0 2 1.7 3.3 3.8 3.3 1.4 0 2-.6 2.7-.6s1.3.6 2.7.6c2.1 0 3.8-1.3 3.8-3.3 0-3.1-3-5.7-6.5-5.7Z"/></svg></span>PawVerse</div>
+        <p class="desc">Premium, vet-reviewed food, gear and care for every kind of pet — delivered fast, backed by real people.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="dogs.html">Dogs</a></li>
+          <li><a href="cats.html">Cats</a></li>
+          <li><a href="shop.html?q=food">Food</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="deals.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="vet.html">Vet Booking</a></li>
+          <li><a href="adopt.html">Pet Adoption</a></li>
+          <li><a href="shop.html?q=grooming">Grooming</a></li>
+          <li><a href="#">Pet Insurance</a></li>
+          <li><a href="#">Training</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="care.html">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PawVerse, Inc. All rights reserved.</span>
+      <div class="pay-icons">
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  // Tab toggle between Login / Signup
+  function showAuthTab(tab){
+    document.querySelectorAll('#authToggle button').forEach(b=> b.classList.toggle('active', b.dataset.tab===tab));
+    document.getElementById('loginCard').style.display = tab==='login' ? '' : 'none';
+    document.getElementById('signupCard').style.display = tab==='signup' ? '' : 'none';
+  }
+  document.querySelectorAll('#authToggle button').forEach(b=> b.addEventListener('click', ()=> showAuthTab(b.dataset.tab)));
+  document.querySelectorAll('[data-switch]').forEach(a=> a.addEventListener('click', (e)=>{ e.preventDefault(); showAuthTab(a.dataset.switch); }));
+
+  function setInvalid(fieldId, invalid){
+    document.getElementById(fieldId).classList.toggle('invalid', invalid);
+  }
+  const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+
+  function renderDashboard(name){
+    const first = name.trim().split(' ')[0] || 'there';
+    const initial = first.charAt(0).toUpperCase();
+    document.getElementById('authWrap').innerHTML = `
+      <div class="dash-card">
+        <div class="dash-avatar">${initial}</div>
+        <h2 style="font-size:22px;margin-bottom:6px;">Welcome, ${first}!</h2>
+        <p style="color:var(--muted);font-size:13.5px;">You're logged in — this preview account resets on refresh since there's no backend connected yet.</p>
+        <div class="dash-grid">
+          <div class="dash-stat"><strong>0</strong><span>Orders</span></div>
+          <div class="dash-stat"><strong id="dashWish">0</strong><span>Wishlist</span></div>
+          <div class="dash-stat"><strong>0</strong><span>Pets saved</span></div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+          <a href="shop.html" class="btn btn-primary">Start shopping</a>
+          <a href="vet.html" class="btn btn-outline">Book a vet visit</a>
+        </div>
+        <p class="auth-switch"><a href="account.html">Log out</a></p>
+      </div>`;
+    const wc = document.querySelector('.js-wish-count');
+    if(document.getElementById('dashWish') && wc) document.getElementById('dashWish').textContent = wc.textContent || '0';
+  }
+
+  document.getElementById('loginForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const email = document.getElementById('loginEmail').value.trim();
+    const pass = document.getElementById('loginPass').value;
+    const emailInvalid = !emailOk(email);
+    const passInvalid = pass.length < 6;
+    setInvalid('loginEmailField', emailInvalid);
+    setInvalid('loginPassField', passInvalid);
+    if(emailInvalid || passInvalid) return;
+    toast('Logged in successfully');
+    renderDashboard(email.split('@')[0]);
+  });
+
+  document.getElementById('signupForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('signupName').value.trim();
+    const email = document.getElementById('signupEmail').value.trim();
+    const pass = document.getElementById('signupPass').value;
+    const confirm = document.getElementById('signupConfirm').value;
+
+    const nameInvalid = name.length < 2;
+    const emailInvalid = !emailOk(email);
+    const passInvalid = pass.length < 6;
+    const confirmInvalid = pass !== confirm || confirm.length===0;
+
+    setInvalid('signupNameField', nameInvalid);
+    setInvalid('signupEmailField', emailInvalid);
+    setInvalid('signupPassField', passInvalid);
+    setInvalid('signupConfirmField', confirmInvalid);
+
+    if(nameInvalid || emailInvalid || passInvalid || confirmInvalid) return;
+    if(!document.getElementById('signupTerms').checked){ toast('Please agree to the Terms to continue'); return; }
+
+    toast('Account created — welcome to PawVerse!');
+    renderDashboard(name);
+  });
+</script>
+</body>
+</html>
